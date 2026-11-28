@@ -15,3 +15,5 @@
 .aws/
 .void-npm-cache/
 __pycache__/
+
+/void-main.bundle
