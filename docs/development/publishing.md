@@ -3,7 +3,7 @@
 If the workspace was produced with read-only Git metadata, clone the supplied local bundle elsewhere to recover the `main` history. The bundle contains source history only.
 
 ```sh
-git clone /path/to/void-main.bundle void-source
+git clone -o bundle /path/to/void-main.bundle void-source
 cd void-source
 git log --oneline
 ```
