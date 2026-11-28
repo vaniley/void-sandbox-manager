@@ -1,0 +1,17 @@
+/target/
+**/node_modules/
+**/dist/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3*
+*.log
+.env
+.env.*
+.idea/
+.DS_Store
+.agents/
+.codex/
+.aws/
+.void-npm-cache/
+__pycache__/
